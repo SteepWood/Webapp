@@ -1,6 +1,6 @@
 /**
- * Tell IndexNow (Bing and the other IndexNow engines) about Batch 4
- * and the posts edited by the legal-name fix or the backfill.
+ * Tell IndexNow (Bing and the other IndexNow engines) about Batch 5
+ * and the posts edited by the licence fix or the Batch 5 backfill.
  *
  * Run only after https://steepwood.com.au/{key}.txt is live.
  * A 200 or 202 response means the list was accepted.
@@ -12,6 +12,29 @@ const HOST = "steepwood.com.au";
 const ORIGIN = `https://${HOST}`;
 
 const NEW_POSTS = [
+  "office-fitout-north-sydney",
+  "outdoor-kitchen-newcastle",
+  "custom-kitchens-terrigal-erina",
+  "deck-builders-port-stephens",
+  "bar-fitout-sydney",
+  "home-office-joinery-hills-district",
+  "office-fitout-wollongong",
+  "shop-fitout-penrith",
+  "cellar-door-fitout-hunter-valley",
+  "deck-builders-central-coast",
+  "kitchen-installation-port-stephens",
+  "timber-slat-wall-sydney",
+  "reception-desk-sydney",
+  "barber-shop-fitout-newcastle",
+];
+
+/**
+ * Earlier posts touched by the Batch 5 licence fix (505342C) and/or
+ * Batch 5 backfill links. Includes Batches 2–4 (and prior IndexNow lists
+ * from Batch 4's legal-name pass) so Bing sees the final copy.
+ */
+const EDITED_EARLIER_POSTS = [
+  // Batch 4
   "office-fitout-parramatta",
   "kitchen-installation-lake-macquarie",
   "shop-fitout-maitland",
@@ -22,10 +45,7 @@ const NEW_POSTS = [
   "warehouse-office-fitout-western-sydney",
   "kitchen-installation-maitland-hunter-valley",
   "childcare-centre-joinery-nsw",
-];
-
-/** Batch 2 and Batch 3: legal-name fix. Backfill links are a subset of Batch 3. */
-const EDITED_EARLIER_POSTS = [
+  // Batch 2
   "laundry-joinery-cost-nsw",
   "kitchen-renovation-timeline-lead-times-nsw",
   "porcelain-sintered-stone-benchtop-cost-nsw",
@@ -56,6 +76,7 @@ const EDITED_EARLIER_POSTS = [
   "southern-highlands-hunter-valley-joinery-guide",
   "regional-nsw-joinery-guide",
   "new-home-joinery-growth-corridors-nsw",
+  // Batch 3
   "office-fitout-newcastle-guide",
   "kitchen-installation-cost-nsw",
   "shop-fitout-newcastle-guide",

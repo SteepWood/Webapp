@@ -1,5 +1,5 @@
 /**
- * Indexing readiness for every blog URL in the live sitemap, plus the Batch 4 posts.
+ * Indexing readiness for every blog URL in the live sitemap, plus the Batch 5 posts.
  * Node only. Exits non-zero when any check fails.
  *
  * Usage: node scripts/indexing-check.mjs [--out report.json]
@@ -11,17 +11,21 @@ const ORIGIN = "https://steepwood.com.au";
 const SITEMAP_URL = `${ORIGIN}/sitemap.xml`;
 const IMAGE_SITEMAP_URL = `${ORIGIN}/sitemap-images.xml`;
 
-const BATCH4 = [
-  "office-fitout-parramatta",
-  "kitchen-installation-lake-macquarie",
-  "shop-fitout-maitland",
-  "deck-builders-lake-macquarie",
-  "restaurant-fitout-newcastle",
-  "home-office-joinery-north-shore-sydney",
-  "pharmacy-fitout-nsw",
-  "warehouse-office-fitout-western-sydney",
-  "kitchen-installation-maitland-hunter-valley",
-  "childcare-centre-joinery-nsw",
+const BATCH5 = [
+  "office-fitout-north-sydney",
+  "outdoor-kitchen-newcastle",
+  "custom-kitchens-terrigal-erina",
+  "deck-builders-port-stephens",
+  "bar-fitout-sydney",
+  "home-office-joinery-hills-district",
+  "office-fitout-wollongong",
+  "shop-fitout-penrith",
+  "cellar-door-fitout-hunter-valley",
+  "deck-builders-central-coast",
+  "kitchen-installation-port-stephens",
+  "timber-slat-wall-sydney",
+  "reception-desk-sydney",
+  "barber-shop-fitout-newcastle",
 ];
 
 const IMAGE_SLOTS = ["hero", "og", "inline-01", "inline-02", "inline-wide"];
@@ -171,10 +175,34 @@ function collectLegalNames(value, names) {
   }
 }
 
+/**
+ * Collect NSW contractor licence numbers only from structured identifier
+ * nodes (PropertyValue / identifier.value), not from articleBody examples.
+ */
+function collectLicenceIds(value, ids) {
+  if (Array.isArray(value)) {
+    for (const item of value) collectLicenceIds(item, ids);
+    return;
+  }
+  if (!value || typeof value !== "object") return;
+
+  const propertyId =
+    typeof value.propertyID === "string" ? value.propertyID : "";
+  const name = typeof value.name === "string" ? value.name : "";
+  const isLicenceNode = /licen|contractor/i.test(`${propertyId} ${name}`);
+  if (isLicenceNode && typeof value.value === "string") {
+    const match = value.value.match(/\b(\d{6}[A-Z]?)\b/i);
+    if (match) ids.push(match[1].toUpperCase());
+  }
+
+  for (const child of Object.values(value)) collectLicenceIds(child, ids);
+}
+
 function parseJsonLd(html) {
   const errors = [];
   const types = new Set();
   const legalNames = [];
+  const licenceIds = [];
   const blocks = [
     ...html.matchAll(
       /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
@@ -186,11 +214,12 @@ function parseJsonLd(html) {
       const data = JSON.parse(block[1]);
       collectTypes(data, types);
       collectLegalNames(data, legalNames);
+      collectLicenceIds(data, licenceIds);
     } catch (error) {
       errors.push(`JSON-LD parse: ${error instanceof Error ? error.message : "invalid"}`);
     }
   }
-  return { errors, types, legalNames };
+  return { errors, types, legalNames, licenceIds };
 }
 
 function internalLinks(html, pageUrl) {
@@ -258,7 +287,7 @@ async function main() {
   );
 
   const blogUrls = [...sitemapUrls].filter((url) => url.includes("/blog/"));
-  const targets = [...new Set([...blogUrls, ...BATCH4.map(postUrl)])].sort();
+  const targets = [...new Set([...blogUrls, ...BATCH5.map(postUrl)])].sort();
   console.log(`Checking ${targets.length} blog URLs (${blogUrls.length} in sitemap).`);
 
   const pages = await mapPool(targets, PAGE_CONCURRENCY, async (pageUrl) => {
@@ -327,11 +356,18 @@ async function main() {
       if (hasPlaceholderImage(page.html)) failures.push("placeholder image");
 
       if (page.html.includes("Pavit Cabinetry")) failures.push('text contains "Pavit Cabinetry"');
+      if (/Licence\s*489553C/i.test(page.html) || /License\s*489553C/i.test(page.html)) {
+        failures.push('text contains "Licence 489553C"');
+      }
 
       const jsonLd = parseJsonLd(page.html);
       for (const error of jsonLd.errors) failures.push(error);
       const badNames = jsonLd.legalNames.filter((name) => name !== "Pavit Pty Ltd");
       if (badNames.length > 0) failures.push(`legalName ${badNames.join(", ")}`);
+      const badLicences = jsonLd.licenceIds.filter((id) => id !== "505342C");
+      if (badLicences.length > 0) {
+        failures.push(`licence identifier ${badLicences.join(", ")}`);
+      }
 
       if (isPost) {
         for (const type of REQUIRED_TYPES) {
