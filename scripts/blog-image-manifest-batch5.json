@@ -1,0 +1,310 @@
+{
+  "office-fitout-north-sydney": {
+    "hero": {
+      "alt": "Office fitout boardroom with a long timber table, timber wall panelling and city views at dusk",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Boardroom with a long timber table, slatted timber wall and city skyline at dusk",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of an oak veneer reception counter edge meeting a pale porcelain top",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Meeting room credenza with ventilated timber doors below a wall-mounted screen",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished North Sydney office breakout kitchenette with timber joinery and harbour light",
+      "source": "generate"
+    }
+  },
+  "outdoor-kitchen-newcastle": {
+    "hero": {
+      "alt": "Outdoor kitchen with fluted timber island, built-in barbecue and ocean view under a covered alfresco",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Covered alfresco kitchen with a slatted timber island, built-in barbecue and Norfolk pine at sunset",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a marine-grade cabinet door with stainless steel hinge and sealed edge",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Outdoor kitchen bench with built-in sink and timber cabinetry beside a sliding door",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Newcastle backyard outdoor kitchen and dining area on a hardwood deck",
+      "source": "generate"
+    }
+  },
+  "custom-kitchens-terrigal-erina": {
+    "hero": {
+      "alt": "Custom kitchen with oak cabinetry, a slatted timber island, stone benchtop and a leafy view through sliding doors",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Oak kitchen with a long island, pendant lights and bar stools beside garden glazing",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a porcelain benchtop edge on an oak island cabinet",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Butler's pantry with oak open shelving and a second sink in a Central Coast home",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Terrigal kitchen opening onto a deck with bushland and ocean glimpses",
+      "source": "generate"
+    }
+  },
+  "deck-builders-port-stephens": {
+    "hero": {
+      "alt": "Hardwood deck on a Port Stephens home with timber steps, glass balustrade and the bay beyond at golden hour",
+      "source": "generate"
+    },
+    "og": {
+      "alt": "Spotted gum deck with wide timber steps down to a sandy coastal garden",
+      "source": "generate"
+    },
+    "inline-01": {
+      "alt": "Close detail of hardwood deck boards fixed with 316 stainless steel screws",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Deck subframe on screw piles above sandy ground on a Port Stephens block",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Port Stephens deck with outdoor dining and the bay beyond",
+      "source": "generate"
+    }
+  },
+  "bar-fitout-sydney": {
+    "hero": {
+      "alt": "Bar fitout with dark timber panelling, a curved timber bar counter, lit back-bar shelving and leather lounge seating",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Dark timber bar with lit back-bar bottle shelving, bar stools and pendant lights",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a hardwood bar top edge and brass foot rail",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Upholstered banquette with timber base and wall panelling in a Sydney bar",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Sydney small bar with warm lighting, timber bar counter and lounge seating",
+      "source": "generate"
+    }
+  },
+  "home-office-joinery-hills-district": {
+    "hero": {
+      "alt": "Home office joinery with built-in timber bookshelves, a fluted wall, a leather window seat and garden views",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Built-in timber bookshelves around a leather window seat with garden glazing",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a cable grommet and soft-close drawer in an oak veneer desk",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Built-in oak desk under a window in a Hills District study with open shelving",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Floor-to-ceiling timber bookshelves with a library ladder beside an open-plan living area",
+      "source": "owner-photo"
+    }
+  },
+  "office-fitout-wollongong": {
+    "hero": {
+      "alt": "Office fitout reception with a curved fluted timber counter, timber wall panelling, a garden view and a pebble water feature",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Curved fluted timber reception counter with concealed lighting and a pebble water feature",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of laminate kitchenette benchtop and soft-close drawer in an office",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Full-height timber storage wall with mixed open and closed cabinets in an office",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Wollongong office with timber joinery, meeting room glazing and escarpment light",
+      "source": "generate"
+    }
+  },
+  "shop-fitout-penrith": {
+    "hero": {
+      "alt": "Retail shop fitout with timber display shelving, a curved service counter and warm downlights",
+      "source": "generate"
+    },
+    "og": {
+      "alt": "Curved timber service counter with an accessible lower section in a retail shop",
+      "source": "generate"
+    },
+    "inline-01": {
+      "alt": "Close detail of adjustable timber shelving on black steel brackets",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Mobile timber display island on castors in a Western Sydney boutique",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Penrith shop interior with timber display walls and warm lighting",
+      "source": "generate"
+    }
+  },
+  "cellar-door-fitout-hunter-valley": {
+    "hero": {
+      "alt": "Cellar door tasting room with a full-height timber wine wall, glass display shelving and a fluted timber island with a stone top",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Timber wine wall with lit bottle racking and a fluted island in a tasting room",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a hardwood tasting bar top with wine glasses and a sealed finish",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Timber retail display table with gift shelving in a winery cellar door",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Hunter Valley cellar door with tasting bar and vineyard views through glazing",
+      "source": "generate"
+    }
+  },
+  "deck-builders-central-coast": {
+    "hero": {
+      "alt": "Spotted gum timber deck on a sloping Central Coast block with a timber balustrade and bushland views",
+      "source": "generate"
+    },
+    "og": {
+      "alt": "Raised blackbutt deck with timber stairs on a steep Central Coast block",
+      "source": "generate"
+    },
+    "inline-01": {
+      "alt": "Close detail of hardwood deck boards with even gaps and stainless steel screws",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Deck balustrade with timber posts and stainless steel wire above bushland",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Central Coast deck with outdoor dining and spotted gums beyond",
+      "source": "generate"
+    }
+  },
+  "kitchen-installation-port-stephens": {
+    "hero": {
+      "alt": "Coastal kitchen installation with white shaker cabinets, a timber island and a light porcelain benchtop near the water",
+      "source": "generate"
+    },
+    "og": {
+      "alt": "Newly installed white shaker kitchen cabinets in a Port Stephens coastal home",
+      "source": "generate"
+    },
+    "inline-01": {
+      "alt": "Close detail of a stainless steel hinge on a moisture-resistant cabinet carcass",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Installer's hands levelling a base cabinet with a spirit level on site",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Completed Port Stephens kitchen with porcelain benchtop and water view beyond",
+      "source": "generate"
+    }
+  },
+  "timber-slat-wall-sydney": {
+    "hero": {
+      "alt": "Curved hallway lined with vertical timber slat cladding and warm concealed lighting",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Curved timber slat wall with a concealed door and soft lighting at the base",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Hands oiling a timber slat panel with a cloth on a workshop bench",
+      "source": "owner-photo"
+    },
+    "inline-02": {
+      "alt": "Entry foyer with a timber slat wall, a hidden door, a leather bench and a skylight",
+      "source": "owner-photo"
+    },
+    "inline-wide": {
+      "alt": "Floating timber staircase with glass balustrade beside a full-height timber slat wall",
+      "source": "owner-photo"
+    }
+  },
+  "reception-desk-sydney": {
+    "hero": {
+      "alt": "Curved fluted timber reception desk with a timber ledge, a slatted feature wall and leather lounge chairs",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Curved fluted timber reception desk with leather chairs in a Sydney office foyer",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Hands planing a fluted timber panel with a set of calipers on the bench",
+      "source": "owner-photo"
+    },
+    "inline-02": {
+      "alt": "Accessible lower section of a timber reception counter with knee clearance",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Sydney office reception with a fluted desk and a slatted logo wall",
+      "source": "generate"
+    }
+  },
+  "barber-shop-fitout-newcastle": {
+    "hero": {
+      "alt": "Barber shop fitout with timber barber stations, arched mirrors, leather barber chairs and warm lighting",
+      "source": "owner-photo"
+    },
+    "og": {
+      "alt": "Timber barber stations with arched mirrors and leather barber chairs",
+      "source": "owner-photo"
+    },
+    "inline-01": {
+      "alt": "Close detail of a barber station drawer with clipper holders and an internal power outlet",
+      "source": "generate"
+    },
+    "inline-02": {
+      "alt": "Lit timber retail shelving with grooming products beside a barber shop counter",
+      "source": "generate"
+    },
+    "inline-wide": {
+      "alt": "Finished Newcastle barber shop with timber stations and a built-in waiting bench",
+      "source": "generate"
+    }
+  }
+}

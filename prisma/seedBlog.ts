@@ -42,7 +42,7 @@ export async function seedBlogPosts(prisma: PrismaClient): Promise<void> {
     // are listed via blogPublishedCutoff, so 07:00 today is not clamped.
     const publishedAt = post.publishedAt;
 
-    // Batch 1–4: publishedAt from frontmatter dates (Batch 4: 7–16 Nov 2026).
+    // Batch 1–5: publishedAt from frontmatter dates (Batch 5: 17–30 Nov 2026).
     await prisma.blogPost.upsert({
       where: { slug: post.slug },
       update: {

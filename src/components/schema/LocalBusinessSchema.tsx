@@ -34,7 +34,7 @@ export function LocalBusinessSchema({ city }: LocalBusinessSchemaProps) {
       { "@type": "PropertyValue", name: "ABN", value: "52 697 313 269" },
       {
         "@type": "PropertyValue",
-        name: "NSW Carpentry Contractor Licence",
+        name: "NSW Contractor Licence (Carpenter)",
         value: "505342C",
       },
     ],

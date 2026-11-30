@@ -1,6 +1,6 @@
 /**
  * Snapshot BlogPost.updatedAt, then after a blog seed restore untouched
- * posts and set edited / Batch 4 posts to the go-live timestamp.
+ * posts and set edited / Batch 5 posts to the go-live timestamp.
  *
  * Usage:
  *   pnpm exec dotenv -e .env.local -- tsx scripts/apply-blog-datemodified.ts snapshot
@@ -16,15 +16,17 @@ import {
   BATCH2_BLOG_SLUGS,
   BATCH3_BLOG_SLUGS,
   BATCH4_BLOG_SLUGS,
+  BATCH5_BLOG_SLUGS,
 } from "../src/lib/blog/launchPackShared";
 
 const SNAPSHOT_PATH = path.join(os.tmpdir(), "steepwood-blog-updated-at.json");
-const DATE_MODIFIED = new Date("2026-11-16T07:00:00+11:00");
+const DATE_MODIFIED = new Date("2026-11-30T07:00:00+11:00");
 
 const EDITED_SLUGS = [
   ...BATCH2_BLOG_SLUGS,
   ...BATCH3_BLOG_SLUGS,
   ...BATCH4_BLOG_SLUGS,
+  ...BATCH5_BLOG_SLUGS,
 ];
 
 const prisma = new PrismaClient();
@@ -72,14 +74,14 @@ async function main() {
     console.log(`Restored updatedAt on ${restored} untouched posts.`);
 
     const sample = await prisma.blogPost.findUnique({
-      where: { slug: "childcare-centre-joinery-nsw" },
+      where: { slug: "barber-shop-fitout-newcastle" },
       select: { publishedAt: true, updatedAt: true },
     });
     const older = await prisma.blogPost.findUnique({
       where: { slug: "custom-kitchen-cost-nsw-2026" },
       select: { updatedAt: true },
     });
-    console.log("batch4 sample", sample);
+    console.log("batch5 sample", sample);
     console.log("batch1 sample", older);
   } else {
     throw new Error("Usage: snapshot | apply");

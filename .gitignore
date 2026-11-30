@@ -57,3 +57,7 @@ scripts/seo-indexing-urls.txt
 # Legacy nested app copy (repo root is canonical)
 /webapp/
 .env*
+
+# local seed/export scratch
+/tmp/
+

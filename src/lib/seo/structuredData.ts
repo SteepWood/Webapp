@@ -57,11 +57,11 @@ export function rootStructuredData(
       },
       {
         "@type": "PropertyValue",
-        propertyID: "NSW Carpentry Contractor Licence",
+        propertyID: "NSW Contractor Licence (Carpenter)",
         value: CARPENTRY_LICENCE_DISPLAY.replace(
-          "NSW Carpentry Contractor Licence ",
+          /^NSW (?:Carpentry )?Contractor Licence\s+/,
           "",
-        ),
+        ).replace(/\s*\(Carpenter\)$/, ""),
       },
     ],
     address: {

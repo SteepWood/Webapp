@@ -52,7 +52,7 @@ The red flags below appear consistently in NSW Fair Trading disputes and communi
 
 | Red flag | What it signals |
 |---|---|
-| No NSW Carpentry Contractor Licence number provided | Work is unlicensed and uninsured — illegal for residential projects above $5,000 |
+| No NSW Contractor Licence (Carpenter) number provided | Work is unlicensed and uninsured — illegal for residential projects above $5,000 |
 | Upfront deposit above 30% | Possible cashflow problems; high risk of non-delivery |
 | No written scope of works | No legal protection if the job goes wrong |
 | No public liability or contract works insurance | You bear the cost of any damage or injury |

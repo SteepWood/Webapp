@@ -92,6 +92,24 @@ export const BATCH4_BLOG_SLUGS = [
   "childcare-centre-joinery-nsw",
 ] as const;
 
+/** Batch 5 — one post per day, 17–30 Nov 2026, published together on 30 Nov. */
+export const BATCH5_BLOG_SLUGS = [
+  "office-fitout-north-sydney",
+  "outdoor-kitchen-newcastle",
+  "custom-kitchens-terrigal-erina",
+  "deck-builders-port-stephens",
+  "bar-fitout-sydney",
+  "home-office-joinery-hills-district",
+  "office-fitout-wollongong",
+  "shop-fitout-penrith",
+  "cellar-door-fitout-hunter-valley",
+  "deck-builders-central-coast",
+  "kitchen-installation-port-stephens",
+  "timber-slat-wall-sydney",
+  "reception-desk-sydney",
+  "barber-shop-fitout-newcastle",
+] as const;
+
 export const BATCH2_HARD_BLOCK_SLUGS = [
   "porcelain-sintered-stone-benchtop-cost-nsw",
   "nsw-building-licence-hbcf-warranty-guide",
@@ -102,6 +120,7 @@ export const ALL_SEEDED_BLOG_SLUGS = [
   ...BATCH2_BLOG_SLUGS,
   ...BATCH3_BLOG_SLUGS,
   ...BATCH4_BLOG_SLUGS,
+  ...BATCH5_BLOG_SLUGS,
 ] as const;
 
 /** Listing cutoff so a 07:00 Sydney post on today's date is included before 07:00. */

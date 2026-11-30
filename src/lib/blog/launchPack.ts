@@ -11,6 +11,7 @@ import {
   BATCH2_HARD_BLOCK_SLUGS,
   BATCH3_BLOG_SLUGS,
   BATCH4_BLOG_SLUGS,
+  BATCH5_BLOG_SLUGS,
   LAUNCH_PACK_SLUGS,
   RETIRED_BLOG_SLUG_MAP,
   RETIRED_BLOG_SLUGS,
@@ -72,6 +73,22 @@ const BATCH4_RESEARCH_DIR = path.join(
   "docs",
   "blog",
   "batch4",
+  "research",
+);
+
+const BATCH5_POSTS_DIR = path.join(
+  /* turbopackIgnore: true */ process.cwd(),
+  "docs",
+  "blog",
+  "batch5",
+  "posts",
+);
+
+const BATCH5_RESEARCH_DIR = path.join(
+  /* turbopackIgnore: true */ process.cwd(),
+  "docs",
+  "blog",
+  "batch5",
   "research",
 );
 
@@ -201,6 +218,7 @@ function defaultImageAlts(
 
 function resolveResearchPath(slug: string): string | null {
   const candidates = [
+    path.join(BATCH5_RESEARCH_DIR, `RESEARCH-${slug}.md`),
     path.join(BATCH4_RESEARCH_DIR, `RESEARCH-${slug}.md`),
     path.join(BATCH3_RESEARCH_DIR, `RESEARCH-${slug}.md`),
     path.join(BATCH2_RESEARCH_DIR, `RESEARCH-${slug}.md`),
@@ -260,7 +278,10 @@ export function parseLaunchPackPostFile(filePath: string): LaunchPackBlogPost {
 
   const content = normaliseMdxContent(stripLeadingH1(body, data.title));
   const researchAlts = loadResearchImageAlts(data.slug);
-  const packAlts = (BATCH4_BLOG_SLUGS as readonly string[]).includes(data.slug)
+  const packAlts = (
+    BATCH4_BLOG_SLUGS as readonly string[]
+  ).includes(data.slug) ||
+  (BATCH5_BLOG_SLUGS as readonly string[]).includes(data.slug)
     ? getBlogImageAltsFromPack(data.slug)
     : null;
   const heroAlt = data.hero?.alt ?? packAlts?.hero ?? researchAlts.hero ?? null;
@@ -322,10 +343,17 @@ export function loadLaunchPackPosts(): LaunchPackBlogPost[] {
   const batch2 = loadPostsFromDirectory(BATCH2_POSTS_DIR);
   const batch3 = loadPostsFromDirectory(BATCH3_POSTS_DIR);
   const batch4 = loadPostsFromDirectory(BATCH4_POSTS_DIR);
+  const batch5 = loadPostsFromDirectory(BATCH5_POSTS_DIR);
 
   const bySlug = new Map<string, LaunchPackBlogPost>();
 
-  for (const post of [...batch1, ...batch2, ...batch3, ...batch4]) {
+  for (const post of [
+    ...batch1,
+    ...batch2,
+    ...batch3,
+    ...batch4,
+    ...batch5,
+  ]) {
     bySlug.set(post.slug, post);
   }
 
@@ -343,9 +371,11 @@ export {
   BATCH2_POSTS_DIR,
   BATCH3_POSTS_DIR,
   BATCH4_POSTS_DIR,
+  BATCH5_POSTS_DIR,
   BATCH2_BLOG_SLUGS,
   BATCH3_BLOG_SLUGS,
   BATCH4_BLOG_SLUGS,
+  BATCH5_BLOG_SLUGS,
   LAUNCH_PACK_SLUGS,
   RETIRED_BLOG_SLUGS,
   RETIRED_BLOG_SLUG_MAP,

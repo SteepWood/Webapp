@@ -85,6 +85,23 @@ const BATCH4_SLUGS = [
   "childcare-centre-joinery-nsw",
 ];
 
+const BATCH5_SLUGS = [
+  "office-fitout-north-sydney",
+  "outdoor-kitchen-newcastle",
+  "custom-kitchens-terrigal-erina",
+  "deck-builders-port-stephens",
+  "bar-fitout-sydney",
+  "home-office-joinery-hills-district",
+  "office-fitout-wollongong",
+  "shop-fitout-penrith",
+  "cellar-door-fitout-hunter-valley",
+  "deck-builders-central-coast",
+  "kitchen-installation-port-stephens",
+  "timber-slat-wall-sydney",
+  "reception-desk-sydney",
+  "barber-shop-fitout-newcastle",
+];
+
 const BATCH1_SLUGS = [
   "custom-kitchen-cost-nsw-2026",
   "flat-pack-vs-custom-kitchen-australia",
@@ -94,8 +111,10 @@ const BATCH1_SLUGS = [
   "benchtop-guide-engineered-stone-ban-nsw",
 ];
 
-// Name fix and Batch 4 go-live edited Batch 2, 3 and 4 on this day.
+// Batch 4 go-live day for Batches 2–4 image sitemap lastmod.
 const NAME_FIX_DATE = "2026-11-16";
+// Batch 5 go-live day (licence fix + 14 new posts).
+const BATCH5_DATE = "2026-11-30";
 
 const SLOT_ORDER = ["hero", "inline-01", "inline-02", "inline-wide", "og"];
 
@@ -121,6 +140,14 @@ const BATCH4_META = path.join(
   "docs",
   "blog",
   "batch4",
+  "images",
+  "image-metadata.json",
+);
+const BATCH5_META = path.join(
+  ROOT,
+  "docs",
+  "blog",
+  "batch5",
   "images",
   "image-metadata.json",
 );
@@ -211,6 +238,7 @@ function appendPost(chunks, slug, slots, lastmodIso) {
 const batch2 = indexBySlug(JSON.parse(readFileSync(BATCH2_META, "utf8")));
 const batch3 = indexBySlug(JSON.parse(readFileSync(BATCH3_META, "utf8")));
 const batch4 = indexBySlug(JSON.parse(readFileSync(BATCH4_META, "utf8")));
+const batch5 = indexBySlug(JSON.parse(readFileSync(BATCH5_META, "utf8")));
 
 const chunks = [
   `<?xml version="1.0" encoding="UTF-8"?>`,
@@ -232,7 +260,11 @@ for (const slug of BATCH3_SLUGS) {
 }
 
 for (const slug of BATCH4_SLUGS) {
-  appendPost(chunks, slug, batch4.get(slug), NAME_FIX_DATE);
+  appendPost(chunks, slug, batch4.get(slug), BATCH5_DATE);
+}
+
+for (const slug of BATCH5_SLUGS) {
+  appendPost(chunks, slug, batch5.get(slug), BATCH5_DATE);
 }
 
 chunks.push(`</urlset>`);
@@ -240,5 +272,5 @@ chunks.push(``);
 
 writeFileSync(OUT_PATH, chunks.join("\n"), "utf8");
 console.log(
-  `Wrote ${OUT_PATH} (${BATCH1_SLUGS.length + BATCH2_SLUGS.length + BATCH3_SLUGS.length + BATCH4_SLUGS.length} posts, trailing-slash locs + lastmod).`,
+  `Wrote ${OUT_PATH} (${BATCH1_SLUGS.length + BATCH2_SLUGS.length + BATCH3_SLUGS.length + BATCH4_SLUGS.length + BATCH5_SLUGS.length} posts, trailing-slash locs + lastmod).`,
 );
