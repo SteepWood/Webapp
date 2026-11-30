@@ -121,6 +121,12 @@ Behind the bar, moisture is the enemy. Our [compact laminate guide](/blog/compac
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. We supply and install bar joinery directly for venues or as the subcontractor to your builder. See our [Sydney shopfitting](/shopfitting/sydney) page and our guide to [commercial joinery for Sydney builders](/blog/commercial-joinery-sydney-builders). For food-led venues, our [restaurant fitout guide](/blog/restaurant-fitout-newcastle) and [cafe fitout cost guide](/blog/cafe-fitout-cost-nsw) cover kitchens and counters.
 
+
+## Related guides in this series
+
+- [cellar door fitout in the Hunter Valley](/blog/cellar-door-fitout-hunter-valley)
+- [timber slat wall guide for Sydney](/blog/timber-slat-wall-sydney)
+
 ## Frequently asked questions
 
 ### How much does a bar fitout cost in Sydney?

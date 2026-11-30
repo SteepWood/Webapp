@@ -128,6 +128,12 @@ See our [Central Coast service area](/locations/central-coast) for more suburbs.
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. We design, build and install, and we coordinate the benchtop, plumbing and electrical trades.
 
+
+## Related guides in this series
+
+- [deck builders on the Central Coast](/blog/deck-builders-central-coast)
+- [kitchen installation in Port Stephens](/blog/kitchen-installation-port-stephens)
+
 ## Frequently asked questions
 
 ### How much does a custom kitchen cost in Terrigal?

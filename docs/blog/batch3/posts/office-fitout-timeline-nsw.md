@@ -142,6 +142,7 @@ If you have just decided to move or refit, these steps in the first four weeks s
 
 ## Related guides in this series
 
+- [office fitout guide for Wollongong](/blog/office-fitout-wollongong)
 - [small office fitouts in Sydney](/blog/office-fitout-sydney-small-business)
 - [Christmas shutdown fitout planning](/blog/christmas-shutdown-fitout-planning-nsw)
 

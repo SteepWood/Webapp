@@ -116,6 +116,12 @@ If you want a barbecue or outdoor kitchen, plan it with the deck so gas and wate
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. Our deck work sits within that carpentry licence. Where a job needs another licence class, we say so before you sign.
 
+
+## Related guides in this series
+
+- [deck builders on the Central Coast](/blog/deck-builders-central-coast)
+- [kitchen installation in Port Stephens](/blog/kitchen-installation-port-stephens)
+
 ## Frequently asked questions
 
 ### How much does a deck cost in Port Stephens?

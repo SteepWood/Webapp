@@ -122,6 +122,12 @@ Joinery built off site in a workshop means less time and mess in the centre.
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. We work directly for retailers or as the joinery subcontractor to your builder. Our [Sydney retail shop fitout guide](/blog/retail-shop-fitout-sydney) covers the wider Sydney market, and our [Western Sydney warehouse office guide](/blog/warehouse-office-fitout-western-sydney) covers industrial tenancies. See also [Sydney commercial joinery](/commercial-joinery/sydney) and our [Sydney service area](/locations/sydney).
 
+
+## Related guides in this series
+
+- [custom reception desk guide for Sydney](/blog/reception-desk-sydney)
+- [barber shop fitout guide for Newcastle](/blog/barber-shop-fitout-newcastle)
+
 ## Frequently asked questions
 
 ### How much does a shop fitout cost in Penrith?

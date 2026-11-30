@@ -138,6 +138,11 @@ Getting these answers early means the drawings are right, the trades are booked 
 
 A well-installed kitchen should only need small adjustments over its life. In the first few weeks, doors and drawers can settle slightly as the house moves with the seasons, so we come back to fine-tune hinges and runners if needed. Wipe laminate and 2-pac with a soft damp cloth and mild detergent, and avoid harsh cleaners on edges. Keep the area under the sink dry and report any leaks straight away, because water is the main enemy of board. Run the rangehood when cooking to reduce steam on overhead cabinets. Small habits like these keep a kitchen looking new for many years.
 
+
+## Related guides in this series
+
+- [kitchen installation in Port Stephens](/blog/kitchen-installation-port-stephens)
+
 ## Frequently asked questions
 
 ### How much does kitchen installation cost in Newcastle?

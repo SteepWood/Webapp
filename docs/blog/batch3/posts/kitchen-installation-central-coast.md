@@ -136,6 +136,11 @@ A little preparation makes installation faster and less stressful.
 
 On hillside homes with long stairs, tell us at the measure so we can plan how cabinets and benchtops will be carried in. That avoids damage and keeps the day on schedule.
 
+
+## Related guides in this series
+
+- [custom kitchens in Terrigal and Erina](/blog/custom-kitchens-terrigal-erina)
+
 ## Frequently asked questions
 
 ### How much do kitchen installers charge on the Central Coast?

@@ -133,6 +133,7 @@ If two quotes differ by thousands, the difference is usually in the subframe, th
 
 ## Related guides in this series
 
+- [outdoor kitchen guide for Newcastle](/blog/outdoor-kitchen-newcastle)
 - [deck builders and costs in Sydney](/blog/deck-builders-sydney-cost)
 - [Spotted Gum, Merbau and Blackbutt decking guide](/blog/spotted-gum-merbau-blackbutt-decking-nsw)
 

@@ -114,6 +114,12 @@ The [Lake Macquarie district](https://www.buildinginspectionslakemac.com.au/what
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. Our deck work sits within that carpentry licence. Where a job needs another licence class, we say so before you sign.
 
+
+## Related guides in this series
+
+- [deck builders in Port Stephens](/blog/deck-builders-port-stephens)
+- [deck builders on the Central Coast](/blog/deck-builders-central-coast)
+
 ## Frequently asked questions
 
 ### How much does a deck cost in Lake Macquarie?

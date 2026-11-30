@@ -144,6 +144,11 @@ Hair and beauty businesses may also need to meet local council health requiremen
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty on joinery.
 
+
+## Related guides in this series
+
+- [barber shop fitout guide for Newcastle](/blog/barber-shop-fitout-newcastle)
+
 ## Frequently asked questions
 
 ### How much does a barber shop fitout cost in NSW?

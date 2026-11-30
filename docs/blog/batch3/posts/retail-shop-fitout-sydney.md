@@ -139,6 +139,11 @@ Building in Newcastle and installing in Sydney is common for joinery. Workshop c
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. See our [shopfitting service](/shopfitting) and [Sydney commercial joinery](/commercial-joinery/sydney) pages.
 
+
+## Related guides in this series
+
+- [shop fitout guide for Penrith](/blog/shop-fitout-penrith)
+
 ## Frequently asked questions
 
 ### How much does a retail shop fitout cost in Sydney?

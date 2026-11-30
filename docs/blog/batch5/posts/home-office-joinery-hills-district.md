@@ -119,6 +119,11 @@ Local cabinetmakers such as BND in Girraween and Sydney-wide joiners such as Elb
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. Our [Sydney service area](/locations/sydney) lists the suburbs we install in.
 
+
+## Related guides in this series
+
+- [timber slat wall guide for Sydney](/blog/timber-slat-wall-sydney)
+
 ## Frequently asked questions
 
 ### How much does home office joinery cost in the Hills District?

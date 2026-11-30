@@ -172,6 +172,11 @@ If a family needs to stay in the house, arrange a temporary food and washing-up 
 
 Before you approve the final order, nominate one person to answer site questions. On an Illawarra renovation that might be the homeowner, builder, architect or building manager, but it cannot be everyone by default. Confirm who approves a variation, who holds keys, where components can be left and when the electrical and plumbing trades will finish. That clarity is particularly valuable on a staged escarpment site, where a delayed handover can affect every following trade.
 
+
+## Related guides in this series
+
+- [office fitout guide for Wollongong](/blog/office-fitout-wollongong)
+
 ## FAQ
 
 ### How much is a kitchen renovation in Wollongong?

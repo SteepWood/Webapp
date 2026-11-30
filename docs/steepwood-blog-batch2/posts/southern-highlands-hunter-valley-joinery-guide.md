@@ -151,6 +151,11 @@ A distant workshop is not a reason to isolate the project team. If a local build
 
 The workshop position is straightforward: SteepWood is based in Newcastle, NSW. We offer a free in-home measure and quote across NSW and ACT, and installation crews travel. We do not operate a Southern Highlands or Hunter Valley showroom or a second workshop.
 
+
+## Related guides in this series
+
+- [cellar door fitout in the Hunter Valley](/blog/cellar-door-fitout-hunter-valley)
+
 ## FAQ
 
 ### What does joinery cost in the Southern Highlands?

@@ -127,6 +127,12 @@ Our [Sydney service area](/locations/sydney) lists the suburbs we install in. Fo
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. We work directly for tenants or as the joinery subcontractor to your builder. See our [office fitout service](/office-fitout) and [Sydney commercial joinery](/commercial-joinery/sydney) pages.
 
+
+## Related guides in this series
+
+- [office fitout guide for North Sydney](/blog/office-fitout-north-sydney)
+- [office fitout guide for Wollongong](/blog/office-fitout-wollongong)
+
 ## Frequently asked questions
 
 ### How much does an office fitout cost in Parramatta?

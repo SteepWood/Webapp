@@ -135,6 +135,7 @@ Many clients choose a mix: hardwood stairs and fascia with composite boards, or 
 
 ## Related guides in this series
 
+- [deck builders on the Central Coast](/blog/deck-builders-central-coast)
 - [deck builders and costs in Sydney](/blog/deck-builders-sydney-cost)
 - [hardwood decking species for NSW](/blog/spotted-gum-merbau-blackbutt-decking-nsw)
 

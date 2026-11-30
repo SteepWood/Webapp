@@ -122,6 +122,11 @@ Our [Sydney service area](/locations/sydney) covers all of these suburbs.
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. See our [home office joinery service](/home-office-joinery) page for examples and finishes.
 
+
+## Related guides in this series
+
+- [home office joinery in the Hills District](/blog/home-office-joinery-hills-district)
+
 ## Frequently asked questions
 
 ### How much does home office joinery cost on the North Shore?

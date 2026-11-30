@@ -138,6 +138,7 @@ Planning these early keeps your opening date safe.
 
 ## Related guides in this series
 
+- [barber shop fitout guide for Newcastle](/blog/barber-shop-fitout-newcastle)
 - [custom shop counters and display joinery](/blog/shop-counter-display-joinery)
 - [salon and barber shop fitouts in NSW](/blog/salon-barber-shop-fitout-nsw)
 

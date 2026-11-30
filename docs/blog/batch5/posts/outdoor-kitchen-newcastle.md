@@ -111,6 +111,12 @@ Searches for an outdoor kitchen in Newcastle return a mix of kitchen companies a
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. We take on outdoor joinery and timber decks within our carpentry licence. Where a job needs another licence class, we say so before you sign. Our [Newcastle service area](/locations/newcastle) lists the suburbs we work in.
 
+
+## Related guides in this series
+
+- [deck builders in Port Stephens](/blog/deck-builders-port-stephens)
+- [deck builders on the Central Coast](/blog/deck-builders-central-coast)
+
 ## Frequently asked questions
 
 ### How much does an outdoor kitchen cost in Newcastle?

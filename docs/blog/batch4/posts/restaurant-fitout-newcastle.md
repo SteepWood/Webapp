@@ -129,6 +129,11 @@ If the tenancy is a pharmacy rather than a dining room, start with our [pharmacy
 
 SteepWood is Pavit Pty Ltd trading as SteepWood, ABN 52 697 313 269, NSW Contractor Licence 505342C (Carpenter), with $20 million public liability and a 10-year structural warranty. See our [Newcastle shopfitting](/shopfitting/newcastle) page for retail and hospitality work.
 
+
+## Related guides in this series
+
+- [bar fitout guide for Sydney](/blog/bar-fitout-sydney)
+
 ## Frequently asked questions
 
 ### How much does a restaurant fitout cost in Newcastle?
