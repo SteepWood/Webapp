@@ -1,0 +1,722 @@
+[
+  {
+    "n": 16,
+    "slug": "deck-builders-port-stephens",
+    "slot": "hero",
+    "alt": "Hardwood deck on a Port Stephens home with timber steps, glass balustrade and the bay beyond at golden hour",
+    "prompt": "Hardwood deck on a Port Stephens home with timber steps, glass balustrade and the bay beyond at golden hour, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, wide establishing shot at eye level, subject in the right two-thirds, quiet negative space in the upper left for the dark espresso title band, 35mm lens, deep focus, generous margin on all four edges, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "016-deck-builders-port-stephens-hero.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 17,
+    "slug": "deck-builders-port-stephens",
+    "slot": "og",
+    "alt": "Spotted gum deck with wide timber steps down to a sandy coastal garden",
+    "prompt": "Spotted gum deck with wide timber steps down to a sandy coastal garden, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, one clear focal subject centred, slightly higher contrast so it reads at thumbnail size, 50mm lens, everything important inside the central 80 percent, composed separately from the hero, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 630,
+    "aspect": "16:9",
+    "out": "017-deck-builders-port-stephens-og.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 36,
+    "slug": "shop-fitout-penrith",
+    "slot": "hero",
+    "alt": "Retail shop fitout with timber display shelving, a curved service counter and warm downlights",
+    "prompt": "Retail shop fitout with timber display shelving, a curved service counter and warm downlights, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Penrith Western Sydney: suburban retail strip or shopping centre tenancy, bright inland light, wide establishing shot at eye level, subject in the right two-thirds, quiet negative space in the upper left for the dark espresso title band, 35mm lens, deep focus, generous margin on all four edges, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "036-shop-fitout-penrith-hero.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 37,
+    "slug": "shop-fitout-penrith",
+    "slot": "og",
+    "alt": "Curved timber service counter with an accessible lower section in a retail shop",
+    "prompt": "Curved timber service counter with an accessible lower section in a retail shop, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Penrith Western Sydney: suburban retail strip or shopping centre tenancy, bright inland light, one clear focal subject centred, slightly higher contrast so it reads at thumbnail size, 50mm lens, everything important inside the central 80 percent, composed separately from the hero, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 630,
+    "aspect": "16:9",
+    "out": "037-shop-fitout-penrith-og.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 46,
+    "slug": "deck-builders-central-coast",
+    "slot": "hero",
+    "alt": "Spotted gum timber deck on a sloping Central Coast block with a timber balustrade and bushland views",
+    "prompt": "Spotted gum timber deck on a sloping Central Coast block with a timber balustrade and bushland views, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, wide establishing shot at eye level, subject in the right two-thirds, quiet negative space in the upper left for the dark espresso title band, 35mm lens, deep focus, generous margin on all four edges, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "046-deck-builders-central-coast-hero.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 47,
+    "slug": "deck-builders-central-coast",
+    "slot": "og",
+    "alt": "Raised blackbutt deck with timber stairs on a steep Central Coast block",
+    "prompt": "Raised blackbutt deck with timber stairs on a steep Central Coast block, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, one clear focal subject centred, slightly higher contrast so it reads at thumbnail size, 50mm lens, everything important inside the central 80 percent, composed separately from the hero, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 630,
+    "aspect": "16:9",
+    "out": "047-deck-builders-central-coast-og.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 51,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "hero",
+    "alt": "Coastal kitchen installation with white shaker cabinets, a timber island and a light porcelain benchtop near the water",
+    "prompt": "Coastal kitchen installation with white shaker cabinets, a timber island and a light porcelain benchtop near the water, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, wide establishing shot at eye level, subject in the right two-thirds, quiet negative space in the upper left for the dark espresso title band, 35mm lens, deep focus, generous margin on all four edges, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "051-kitchen-installation-port-stephens-hero.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 52,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "og",
+    "alt": "Newly installed white shaker kitchen cabinets in a Port Stephens coastal home",
+    "prompt": "Newly installed white shaker kitchen cabinets in a Port Stephens coastal home, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, one clear focal subject centred, slightly higher contrast so it reads at thumbnail size, 50mm lens, everything important inside the central 80 percent, composed separately from the hero, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 630,
+    "aspect": "16:9",
+    "out": "052-kitchen-installation-port-stephens-og.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 3,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-01",
+    "alt": "Close detail of an oak veneer reception counter edge meeting a pale porcelain top",
+    "prompt": "Close detail of an oak veneer reception counter edge meeting a pale porcelain top, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as North Sydney: modern commercial tower interior, harbour and city skyline glimpses through full-height glazing, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "003-office-fitout-north-sydney-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 4,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-02",
+    "alt": "Meeting room credenza with ventilated timber doors below a wall-mounted screen",
+    "prompt": "Meeting room credenza with ventilated timber doors below a wall-mounted screen, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as North Sydney: modern commercial tower interior, harbour and city skyline glimpses through full-height glazing, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "004-office-fitout-north-sydney-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 5,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-wide",
+    "alt": "Finished North Sydney office breakout kitchenette with timber joinery and harbour light",
+    "prompt": "Finished North Sydney office breakout kitchenette with timber joinery and harbour light, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as North Sydney: modern commercial tower interior, harbour and city skyline glimpses through full-height glazing, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "005-office-fitout-north-sydney-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 8,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-01",
+    "alt": "Close detail of a marine-grade cabinet door with stainless steel hinge and sealed edge",
+    "prompt": "Close detail of a marine-grade cabinet door with stainless steel hinge and sealed edge, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "008-outdoor-kitchen-newcastle-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 9,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-02",
+    "alt": "Outdoor kitchen bench with built-in sink and timber cabinetry beside a sliding door",
+    "prompt": "Outdoor kitchen bench with built-in sink and timber cabinetry beside a sliding door, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "009-outdoor-kitchen-newcastle-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 10,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-wide",
+    "alt": "Finished Newcastle backyard outdoor kitchen and dining area on a hardwood deck",
+    "prompt": "Finished Newcastle backyard outdoor kitchen and dining area on a hardwood deck, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "010-outdoor-kitchen-newcastle-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 13,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-01",
+    "alt": "Close detail of a porcelain benchtop edge on an oak island cabinet",
+    "prompt": "Close detail of a porcelain benchtop edge on an oak island cabinet, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "013-custom-kitchens-terrigal-erina-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 14,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-02",
+    "alt": "Butler's pantry with oak open shelving and a second sink in a Central Coast home",
+    "prompt": "Butler's pantry with oak open shelving and a second sink in a Central Coast home, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "014-custom-kitchens-terrigal-erina-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 15,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-wide",
+    "alt": "Finished Terrigal kitchen opening onto a deck with bushland and ocean glimpses",
+    "prompt": "Finished Terrigal kitchen opening onto a deck with bushland and ocean glimpses, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "015-custom-kitchens-terrigal-erina-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 18,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-01",
+    "alt": "Close detail of hardwood deck boards fixed with 316 stainless steel screws",
+    "prompt": "Close detail of hardwood deck boards fixed with 316 stainless steel screws, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "018-deck-builders-port-stephens-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 19,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-02",
+    "alt": "Deck subframe on screw piles above sandy ground on a Port Stephens block",
+    "prompt": "Deck subframe on screw piles above sandy ground on a Port Stephens block, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "019-deck-builders-port-stephens-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 20,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-wide",
+    "alt": "Finished Port Stephens deck with outdoor dining and the bay beyond",
+    "prompt": "Finished Port Stephens deck with outdoor dining and the bay beyond, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "020-deck-builders-port-stephens-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 23,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-01",
+    "alt": "Close detail of a hardwood bar top edge and brass foot rail",
+    "prompt": "Close detail of a hardwood bar top edge and brass foot rail, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Sydney: Victorian terrace or modern apartment proportions, sandstone or face brick, filtered city light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "023-bar-fitout-sydney-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 24,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-02",
+    "alt": "Upholstered banquette with timber base and wall panelling in a Sydney bar",
+    "prompt": "Upholstered banquette with timber base and wall panelling in a Sydney bar, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Sydney: Victorian terrace or modern apartment proportions, sandstone or face brick, filtered city light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "024-bar-fitout-sydney-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 25,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-wide",
+    "alt": "Finished Sydney small bar with warm lighting, timber bar counter and lounge seating",
+    "prompt": "Finished Sydney small bar with warm lighting, timber bar counter and lounge seating, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Sydney: Victorian terrace or modern apartment proportions, sandstone or face brick, filtered city light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "025-bar-fitout-sydney-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 28,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "inline-01",
+    "alt": "Close detail of a cable grommet and soft-close drawer in an oak veneer desk",
+    "prompt": "Close detail of a cable grommet and soft-close drawer in an oak veneer desk, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as the Hills District Sydney: newer two-storey family home, pale floors, landscaped garden, leafy suburban light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "028-home-office-joinery-hills-district-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 29,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "inline-02",
+    "alt": "Built-in oak desk under a window in a Hills District study with open shelving",
+    "prompt": "Built-in oak desk under a window in a Hills District study with open shelving, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as the Hills District Sydney: newer two-storey family home, pale floors, landscaped garden, leafy suburban light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "029-home-office-joinery-hills-district-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 33,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-01",
+    "alt": "Close detail of laminate kitchenette benchtop and soft-close drawer in an office",
+    "prompt": "Close detail of laminate kitchenette benchtop and soft-close drawer in an office, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Wollongong NSW: commercial interior with the green Illawarra escarpment or the ocean glimpsed through glazing, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "033-office-fitout-wollongong-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 34,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-02",
+    "alt": "Full-height timber storage wall with mixed open and closed cabinets in an office",
+    "prompt": "Full-height timber storage wall with mixed open and closed cabinets in an office, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Wollongong NSW: commercial interior with the green Illawarra escarpment or the ocean glimpsed through glazing, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "034-office-fitout-wollongong-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 35,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-wide",
+    "alt": "Finished Wollongong office with timber joinery, meeting room glazing and escarpment light",
+    "prompt": "Finished Wollongong office with timber joinery, meeting room glazing and escarpment light, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Wollongong NSW: commercial interior with the green Illawarra escarpment or the ocean glimpsed through glazing, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "035-office-fitout-wollongong-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 38,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-01",
+    "alt": "Close detail of adjustable timber shelving on black steel brackets",
+    "prompt": "Close detail of adjustable timber shelving on black steel brackets, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Penrith Western Sydney: suburban retail strip or shopping centre tenancy, bright inland light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "038-shop-fitout-penrith-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 39,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-02",
+    "alt": "Mobile timber display island on castors in a Western Sydney boutique",
+    "prompt": "Mobile timber display island on castors in a Western Sydney boutique, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Penrith Western Sydney: suburban retail strip or shopping centre tenancy, bright inland light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "039-shop-fitout-penrith-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 40,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-wide",
+    "alt": "Finished Penrith shop interior with timber display walls and warm lighting",
+    "prompt": "Finished Penrith shop interior with timber display walls and warm lighting, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Penrith Western Sydney: suburban retail strip or shopping centre tenancy, bright inland light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "040-shop-fitout-penrith-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 43,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-01",
+    "alt": "Close detail of a hardwood tasting bar top with wine glasses and a sealed finish",
+    "prompt": "Close detail of a hardwood tasting bar top with wine glasses and a sealed finish, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Maitland and the Hunter Valley NSW: heritage brick shopfronts or new estate homes, open paddocks and soft inland light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "043-cellar-door-fitout-hunter-valley-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 44,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-02",
+    "alt": "Timber retail display table with gift shelving in a winery cellar door",
+    "prompt": "Timber retail display table with gift shelving in a winery cellar door, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Maitland and the Hunter Valley NSW: heritage brick shopfronts or new estate homes, open paddocks and soft inland light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "044-cellar-door-fitout-hunter-valley-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 45,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-wide",
+    "alt": "Finished Hunter Valley cellar door with tasting bar and vineyard views through glazing",
+    "prompt": "Finished Hunter Valley cellar door with tasting bar and vineyard views through glazing, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Maitland and the Hunter Valley NSW: heritage brick shopfronts or new estate homes, open paddocks and soft inland light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "045-cellar-door-fitout-hunter-valley-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 48,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-01",
+    "alt": "Close detail of hardwood deck boards with even gaps and stainless steel screws",
+    "prompt": "Close detail of hardwood deck boards with even gaps and stainless steel screws, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "048-deck-builders-central-coast-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 49,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-02",
+    "alt": "Deck balustrade with timber posts and stainless steel wire above bushland",
+    "prompt": "Deck balustrade with timber posts and stainless steel wire above bushland, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "049-deck-builders-central-coast-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 50,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-wide",
+    "alt": "Finished Central Coast deck with outdoor dining and spotted gums beyond",
+    "prompt": "Finished Central Coast deck with outdoor dining and spotted gums beyond, built at the rear of an Australian home in New South Wales, natural garden and native planting beyond, soft late-afternoon Australian sun, the setting reads as the NSW Central Coast: low-set fibro or rendered coastal home, spotted gums and bushland, bright coastal light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "050-deck-builders-central-coast-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 53,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-01",
+    "alt": "Close detail of a stainless steel hinge on a moisture-resistant cabinet carcass",
+    "prompt": "Close detail of a stainless steel hinge on a moisture-resistant cabinet carcass, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "053-kitchen-installation-port-stephens-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 54,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-02",
+    "alt": "Installer's hands levelling a base cabinet with a spirit level on site",
+    "prompt": "Installer's hands levelling a base cabinet with a spirit level on site, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "054-kitchen-installation-port-stephens-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 55,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-wide",
+    "alt": "Completed Port Stephens kitchen with porcelain benchtop and water view beyond",
+    "prompt": "Completed Port Stephens kitchen with porcelain benchtop and water view beyond, installed in a lived-in Australian home, plastered walls, timber floors, soft side light from a window, the setting reads as Port Stephens NSW: coastal home near the bay, sandy soils, banksias and angophoras, bright salty coastal light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "055-kitchen-installation-port-stephens-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 64,
+    "slug": "reception-desk-sydney",
+    "slot": "inline-02",
+    "alt": "Accessible lower section of a timber reception counter with knee clearance",
+    "prompt": "Accessible lower section of a timber reception counter with knee clearance, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Sydney: Victorian terrace or modern apartment proportions, sandstone or face brick, filtered city light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "064-reception-desk-sydney-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 65,
+    "slug": "reception-desk-sydney",
+    "slot": "inline-wide",
+    "alt": "Finished Sydney office reception with a fluted desk and a slatted logo wall",
+    "prompt": "Finished Sydney office reception with a fluted desk and a slatted logo wall, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Sydney: Victorian terrace or modern apartment proportions, sandstone or face brick, filtered city light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "065-reception-desk-sydney-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 68,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-01",
+    "alt": "Close detail of a barber station drawer with clipper holders and an internal power outlet",
+    "prompt": "Close detail of a barber station drawer with clipper holders and an internal power outlet, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, close detail, shallow depth of field, 85mm lens, raking side light to show material texture, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "068-barber-shop-fitout-newcastle-inline-01.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 69,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-02",
+    "alt": "Lit timber retail shelving with grooming products beside a barber shop counter",
+    "prompt": "Lit timber retail shelving with grooming products beside a barber shop counter, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, medium detail from the same scene as inline-01 with identical lighting direction and white balance so the pair reads as one shoot, 50mm lens, 4:3, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1200,
+    "height": 900,
+    "aspect": "4:3",
+    "out": "069-barber-shop-fitout-newcastle-inline-02.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  },
+  {
+    "n": 70,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-wide",
+    "alt": "Finished Newcastle barber shop with timber stations and a built-in waiting bench",
+    "prompt": "Finished Newcastle barber shop with timber stations and a built-in waiting bench, installed in an Australian commercial tenancy, clean finished interior, natural daylight mixed with warm interior lighting, the setting reads as Newcastle NSW: Federation red brick, timber verandah details, coastal Hunter light, wide finished payoff, warmer and softer than the hero, whole assembly visible in its space, 35mm lens, 16:9, warm natural Australian daylight, honey-toned white oak and blackbutt timber, soft cream two-pack cabinetry, pale concrete-look and sintered stone benchtops, matte black and brushed brass hardware, linen and ceramic accents, medium contrast with open detailed shadows, warm white balance, true photograph, indistinguishable from a real photo, shot on a full-frame digital camera with a prime lens, natural available light, true-to-life materials with real wood grain, fine dust and slight imperfections, accurate scale, documentary realism, editorial architectural photography, real Australian joinery, no people's faces and no full figures, hands only where hands are described, absolutely no text, letters, numbers, labels, signage, logos, brand names or watermarks anywhere in the frame, straight true cabinetry lines with no bowing or warping, physically plausible joinery and hardware, no American or British fittings or architecture, no cool blue or fluorescent cast, no HDR, no lens flare, no vignette, no fake bokeh balls, no CGI or 3D render look, no stock-photo styling, no clutter, one single continuous photograph in one unbroken frame: no split panels, no diptych, no triptych, no collage, no grid, no internal borders or dividing lines",
+    "width": 1600,
+    "height": 1000,
+    "aspect": "16:9",
+    "out": "070-barber-shop-fitout-newcastle-inline-wide.png",
+    "refs": [
+      "docs/blog/batch5/images/refs/ref-wollongong-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-slat-hero.jpg",
+      "docs/blog/batch5/images/refs/ref-kitchen-hero.jpg"
+    ]
+  }
+]

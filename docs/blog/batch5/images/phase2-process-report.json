@@ -1,0 +1,692 @@
+[
+  {
+    "n": 1,
+    "slug": "office-fitout-north-sydney",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 2,
+    "slug": "office-fitout-north-sydney",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 3,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 87621,
+    "sizeKb": 86,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "003-office-fitout-north-sydney-inline-01.jpg"
+  },
+  {
+    "n": 4,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 146878,
+    "sizeKb": 143,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "004-office-fitout-north-sydney-inline-02.jpg"
+  },
+  {
+    "n": 5,
+    "slug": "office-fitout-north-sydney",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 151487,
+    "sizeKb": 148,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "005-office-fitout-north-sydney-inline-wide.jpg"
+  },
+  {
+    "n": 6,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 7,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 8,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 110601,
+    "sizeKb": 108,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "008-outdoor-kitchen-newcastle-inline-01.jpg"
+  },
+  {
+    "n": 9,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 164953,
+    "sizeKb": 161,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "009-outdoor-kitchen-newcastle-inline-02.jpg"
+  },
+  {
+    "n": 10,
+    "slug": "outdoor-kitchen-newcastle",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 237769,
+    "sizeKb": 232,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "010-outdoor-kitchen-newcastle-inline-wide.jpg"
+  },
+  {
+    "n": 11,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 12,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 13,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 100295,
+    "sizeKb": 98,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "013-custom-kitchens-terrigal-erina-inline-01.jpg"
+  },
+  {
+    "n": 14,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 119382,
+    "sizeKb": 117,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "014-custom-kitchens-terrigal-erina-inline-02.jpg"
+  },
+  {
+    "n": 15,
+    "slug": "custom-kitchens-terrigal-erina",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 182795,
+    "sizeKb": 179,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "015-custom-kitchens-terrigal-erina-inline-wide.jpg"
+  },
+  {
+    "n": 16,
+    "slug": "deck-builders-port-stephens",
+    "slot": "hero",
+    "status": "ok",
+    "bytes": 217449,
+    "sizeKb": 212,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "016-deck-builders-port-stephens-hero.jpg"
+  },
+  {
+    "n": 17,
+    "slug": "deck-builders-port-stephens",
+    "slot": "og",
+    "status": "ok",
+    "bytes": 151260,
+    "sizeKb": 148,
+    "quality": 84,
+    "width": 1200,
+    "height": 630,
+    "raw": "017-deck-builders-port-stephens-og.jpg"
+  },
+  {
+    "n": 18,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 114262,
+    "sizeKb": 112,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "018-deck-builders-port-stephens-inline-01.jpg"
+  },
+  {
+    "n": 19,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 195318,
+    "sizeKb": 191,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "019-deck-builders-port-stephens-inline-02.jpg"
+  },
+  {
+    "n": 20,
+    "slug": "deck-builders-port-stephens",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 206180,
+    "sizeKb": 201,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "020-deck-builders-port-stephens-inline-wide.jpg"
+  },
+  {
+    "n": 21,
+    "slug": "bar-fitout-sydney",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 22,
+    "slug": "bar-fitout-sydney",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 23,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 124375,
+    "sizeKb": 121,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "023-bar-fitout-sydney-inline-01.jpg"
+  },
+  {
+    "n": 24,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 131433,
+    "sizeKb": 128,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "024-bar-fitout-sydney-inline-02.jpg"
+  },
+  {
+    "n": 25,
+    "slug": "bar-fitout-sydney",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 171165,
+    "sizeKb": 167,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "025-bar-fitout-sydney-inline-wide.jpg"
+  },
+  {
+    "n": 26,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 27,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 28,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 108965,
+    "sizeKb": 106,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "028-home-office-joinery-hills-district-inline-01.jpg"
+  },
+  {
+    "n": 29,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 135039,
+    "sizeKb": 132,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "029-home-office-joinery-hills-district-inline-02.jpg"
+  },
+  {
+    "n": 30,
+    "slug": "home-office-joinery-hills-district",
+    "slot": "inline-wide",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 31,
+    "slug": "office-fitout-wollongong",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 32,
+    "slug": "office-fitout-wollongong",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 33,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 89179,
+    "sizeKb": 87,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "033-office-fitout-wollongong-inline-01.jpg"
+  },
+  {
+    "n": 34,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 98488,
+    "sizeKb": 96,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "034-office-fitout-wollongong-inline-02.jpg"
+  },
+  {
+    "n": 35,
+    "slug": "office-fitout-wollongong",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 161917,
+    "sizeKb": 158,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "035-office-fitout-wollongong-inline-wide.jpg"
+  },
+  {
+    "n": 36,
+    "slug": "shop-fitout-penrith",
+    "slot": "hero",
+    "status": "ok",
+    "bytes": 186306,
+    "sizeKb": 182,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "036-shop-fitout-penrith-hero.jpg"
+  },
+  {
+    "n": 37,
+    "slug": "shop-fitout-penrith",
+    "slot": "og",
+    "status": "ok",
+    "bytes": 102907,
+    "sizeKb": 100,
+    "quality": 84,
+    "width": 1200,
+    "height": 630,
+    "raw": "037-shop-fitout-penrith-og.jpg"
+  },
+  {
+    "n": 38,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 100214,
+    "sizeKb": 98,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "038-shop-fitout-penrith-inline-01.jpg"
+  },
+  {
+    "n": 39,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 116498,
+    "sizeKb": 114,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "039-shop-fitout-penrith-inline-02.jpg"
+  },
+  {
+    "n": 40,
+    "slug": "shop-fitout-penrith",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 178578,
+    "sizeKb": 174,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "040-shop-fitout-penrith-inline-wide.jpg"
+  },
+  {
+    "n": 41,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 42,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 43,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 121168,
+    "sizeKb": 118,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "043-cellar-door-fitout-hunter-valley-inline-01.jpg"
+  },
+  {
+    "n": 44,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 123235,
+    "sizeKb": 120,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "044-cellar-door-fitout-hunter-valley-inline-02.jpg"
+  },
+  {
+    "n": 45,
+    "slug": "cellar-door-fitout-hunter-valley",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 176733,
+    "sizeKb": 173,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "045-cellar-door-fitout-hunter-valley-inline-wide.jpg"
+  },
+  {
+    "n": 46,
+    "slug": "deck-builders-central-coast",
+    "slot": "hero",
+    "status": "ok",
+    "bytes": 221052,
+    "sizeKb": 216,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "046-deck-builders-central-coast-hero.jpg"
+  },
+  {
+    "n": 47,
+    "slug": "deck-builders-central-coast",
+    "slot": "og",
+    "status": "ok",
+    "bytes": 161154,
+    "sizeKb": 157,
+    "quality": 84,
+    "width": 1200,
+    "height": 630,
+    "raw": "047-deck-builders-central-coast-og.jpg"
+  },
+  {
+    "n": 48,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 129447,
+    "sizeKb": 126,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "048-deck-builders-central-coast-inline-01.jpg"
+  },
+  {
+    "n": 49,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 193406,
+    "sizeKb": 189,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "049-deck-builders-central-coast-inline-02.jpg"
+  },
+  {
+    "n": 50,
+    "slug": "deck-builders-central-coast",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 237202,
+    "sizeKb": 232,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "050-deck-builders-central-coast-inline-wide.jpg"
+  },
+  {
+    "n": 51,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "hero",
+    "status": "ok",
+    "bytes": 147474,
+    "sizeKb": 144,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "051-kitchen-installation-port-stephens-hero.jpg"
+  },
+  {
+    "n": 52,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "og",
+    "status": "ok",
+    "bytes": 65505,
+    "sizeKb": 64,
+    "quality": 84,
+    "width": 1200,
+    "height": 630,
+    "raw": "052-kitchen-installation-port-stephens-og.jpg"
+  },
+  {
+    "n": 53,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 69752,
+    "sizeKb": 68,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "053-kitchen-installation-port-stephens-inline-01.jpg"
+  },
+  {
+    "n": 54,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 93475,
+    "sizeKb": 91,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "054-kitchen-installation-port-stephens-inline-02.jpg"
+  },
+  {
+    "n": 55,
+    "slug": "kitchen-installation-port-stephens",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 165969,
+    "sizeKb": 162,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "055-kitchen-installation-port-stephens-inline-wide.jpg"
+  },
+  {
+    "n": 56,
+    "slug": "timber-slat-wall-sydney",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 57,
+    "slug": "timber-slat-wall-sydney",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 58,
+    "slug": "timber-slat-wall-sydney",
+    "slot": "inline-01",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 59,
+    "slug": "timber-slat-wall-sydney",
+    "slot": "inline-02",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 60,
+    "slug": "timber-slat-wall-sydney",
+    "slot": "inline-wide",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 61,
+    "slug": "reception-desk-sydney",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 62,
+    "slug": "reception-desk-sydney",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 63,
+    "slug": "reception-desk-sydney",
+    "slot": "inline-01",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 64,
+    "slug": "reception-desk-sydney",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 120846,
+    "sizeKb": 118,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "064-reception-desk-sydney-inline-02.jpg"
+  },
+  {
+    "n": 65,
+    "slug": "reception-desk-sydney",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 174573,
+    "sizeKb": 170,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "065-reception-desk-sydney-inline-wide.jpg"
+  },
+  {
+    "n": 66,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "hero",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 67,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "og",
+    "status": "skipped-owner-photo"
+  },
+  {
+    "n": 68,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-01",
+    "status": "ok",
+    "bytes": 119520,
+    "sizeKb": 117,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "068-barber-shop-fitout-newcastle-inline-01.jpg"
+  },
+  {
+    "n": 69,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-02",
+    "status": "ok",
+    "bytes": 144971,
+    "sizeKb": 142,
+    "quality": 84,
+    "width": 1200,
+    "height": 900,
+    "raw": "069-barber-shop-fitout-newcastle-inline-02.jpg"
+  },
+  {
+    "n": 70,
+    "slug": "barber-shop-fitout-newcastle",
+    "slot": "inline-wide",
+    "status": "ok",
+    "bytes": 180807,
+    "sizeKb": 177,
+    "quality": 84,
+    "width": 1600,
+    "height": 1000,
+    "raw": "070-barber-shop-fitout-newcastle-inline-wide.jpg"
+  }
+]
